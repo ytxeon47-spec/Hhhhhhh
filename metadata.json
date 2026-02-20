@@ -1,0 +1,5 @@
+{
+  "name": " FrameForge Studio (revive)",
+  "description": "A minimal, browser-based 3D keyframe animation editor. Features a built-in humanoid rig, lighting system, camera tools, and local project persistence.",
+  "requestFramePermissions": []
+}
